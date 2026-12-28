@@ -1,8 +1,8 @@
 # Khalil Rashada
 
-I run community programs for the City of Elizabeth, New Jersey, serve in the U.S. Army Reserve as a signal support systems specialist, and build software for fitness, education and media.
+I coordinate community programs for the City of Elizabeth, New Jersey, serve in the U.S. Army Reserve as a signal support systems specialist, and build software for fitness, education and media.
 
-I come to technology from operations: I find the problem, set the requirements, and manage the work until it is finished. I use AI coding tools, mainly Claude Code, to build, and I require automated tests and review before a change is accepted.
+I come to technology from operations: I find the problem, set the requirements, and manage the work until it is finished. I build with AI coding tools, mainly Claude Code. FastTrack Academy shows how I manage that work: no change is accepted until it passes automated checks.
 
 ## Projects
 
