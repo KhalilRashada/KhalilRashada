@@ -2,18 +2,18 @@
 
 I coordinate community programs for the City of Elizabeth, New Jersey, serve in the U.S. Army Reserve as a signal support systems specialist, and build software for fitness, education and media.
 
-I come to technology from operations: I find the problem, set the requirements, and manage the work until it is finished. I build with AI coding tools, mainly Claude Code. FastTrack Academy shows how I manage that work: no change is accepted until it passes automated checks.
+I come to technology from operations: I find the problem, set the requirements, and manage the work until it is finished. I build with AI coding tools, mainly Claude Code.
 
 ## Projects
 
-| Project | What it is | My role | Status |
+| Project | Area | My role | Status |
 |---|---|---|---|
-| [FitGenius](https://github.com/KhalilRashada/fitgenius-showcase) | Fitness app for iOS and Android with an AI coach, workout logging and meal plans | Founder | In development |
-| [FastTrack Academy](https://github.com/KhalilRashada/fasttrack-academy-showcase) | Home-learning platform where children advance by mastering skills | Creator | Core engine built; no public release yet |
-| [Video toolkit](https://github.com/KhalilRashada/video-toolkit) | Command-line tools for color, captions, audio and quality checks | Creator | In use on my own videos |
-| [Coloring book engine](https://github.com/KhalilRashada/coloring-book-engine-showcase) | Python program that draws print-ready coloring books from code | Creator | In use for my publishing work |
+| FitGenius | Fitness app | Founder | In development |
+| FastTrack Academy | Education | Creator | In development |
+| Video production tools | Media | Creator | In use on my own videos |
+| Publishing tools | Books | Creator | In use for my publishing work |
 
-FitGenius, FastTrack Academy and the coloring book engine are private codebases, so their pages here are overviews. The video toolkit's source is public.
+These are private business projects, so their code and details are not public. I'm happy to talk through my work in an interview.
 
 ## Background
 
